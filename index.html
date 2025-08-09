@@ -1,0 +1,99 @@
+{\rtf1\ansi\ansicpg1254\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="tr">\
+<head>\
+  <meta charset="UTF-8" />\
+  <title>Ho\uc0\u351  Geldiniz</title>\
+  <style>\
+    body \{\
+      margin: 0;\
+      height: 100vh;\
+      background: linear-gradient(135deg, #2c3e50, #34495e);\
+      color: #FFFFFF;\
+      font-family: Arial, sans-serif;\
+      display: flex;\
+      flex-direction: column;\
+      align-items: center;\
+      justify-content: center;\
+      text-align: center;\
+      padding: 20px;\
+    \}\
+\
+    h1 \{\
+      margin-bottom: 30px;\
+      font-weight: 700;\
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.7);\
+    \}\
+\
+    button \{\
+      background: #27ae60;\
+      color: #ecf0f1;\
+      padding: 15px 30px;\
+      font-size: 18px;\
+      border: none;\
+      border-radius: 8px;\
+      cursor: pointer;\
+      margin: 10px;\
+      transition: background-color 0.3s;\
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);\
+    \}\
+\
+    button:hover \{\
+      background-color: #2ecc71;\
+    \}\
+\
+    iframe \{\
+      margin-top: 30px;\
+      width: 560px;\
+      height: 315px;\
+      border: none;\
+      border-radius: 10px;\
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);\
+    \}\
+  </style>\
+</head>\
+<body>\
+\
+  <h1>MERHABA BEN ADANA KERHANELER\uc0\u304 N\u304 N YILDIZ KA\u350 ARLARINDAN B\u304 \u350 G\u304 N\u304 N ANASI GULE</h1>\
+\
+  <button id="playAudioBtn">KUZEN\uc0\u304 N S\u304 KMES\u304  \u304 \'c7\u304 N BURAYA TIKLA</button>\
+\
+  <button id="unmuteVideoBtn">G\'dcNE\uc0\u350 \u304 N S\u304 KMES\u304  \u304 \'c7\u304 N BURAYA TIKLA</button>\
+\
+  <iframe\
+    id="ytplayer"\
+    src="https://www.youtube.com/embed/LjJ03usuTHM?autoplay=1&mute=1"\
+    allow="autoplay; encrypted-media"\
+    allowfullscreen\
+  ></iframe>\
+\
+  <audio id="backgroundAudio" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>\
+\
+  <script>\
+    const audio = document.getElementById('backgroundAudio');\
+    const playAudioBtn = document.getElementById('playAudioBtn');\
+    const unmuteVideoBtn = document.getElementById('unmuteVideoBtn');\
+    const player = document.getElementById('ytplayer');\
+\
+    playAudioBtn.addEventListener('click', () => \{\
+      audio.play();\
+      playAudioBtn.disabled = true;\
+      playAudioBtn.innerText = "VALLA S\uc0\u304 KT\u304 RD\u304 N BEN\u304  KUZENE KATIR K\'dcT\'dcR";\
+    \});\
+\
+    unmuteVideoBtn.addEventListener('click', () => \{\
+      player.src = "https://www.youtube.com/embed/LjJ03usuTHM?autoplay=1&mute=0";\
+      unmuteVideoBtn.disabled = true;\
+      unmuteVideoBtn.innerText = "VALLA KATIR K\'dcT\'dcR S\uc0\u304 KT\u304 RD\u304 N B\u304 \u350 G\u304 N\u304 N ANASINI HELAL OLSUN ";\
+    \});\
+  </script>\
+\
+</body>\
+</html>\
+}
